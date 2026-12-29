@@ -1,0 +1,8 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <view name="system" ifSubset="system-view-artwork:custom">
+    <carousel name="systemcarousel">
+      <minLogoOpacity>0.25</minLogoOpacity>
+    </carousel>
+  </view>
+</theme>

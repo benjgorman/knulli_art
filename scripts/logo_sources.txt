@@ -1,0 +1,8 @@
+n64.svg https://mario.wiki.gallery/images/e/e4/N64_Logo.svg
+snes.svg https://mario.wiki.gallery/images/d/d8/SNES_1992_logo.svg
+sfc.svg https://mario.wiki.gallery/images/9/98/SFCLogo.svg
+gbc.png https://mario.wiki.gallery/images/2/22/GBC_Logo.png
+xbox.png https://halo.wiki.gallery/images/1/1d/Microsoft_Xbox_logo.png
+pal.svg https://mario.wiki.gallery/images/b/b7/SNES_Japan_PAL_Logo.svg
+portmaster.png https://portmaster.games/assets/images/logo.png
+playstation.svg https://cdn.worldvectorlogo.com/logos/playstation-logo-colour.svg

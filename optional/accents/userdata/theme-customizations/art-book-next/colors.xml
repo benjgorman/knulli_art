@@ -1,0 +1,271 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <view name="system" ifSubset="system-view-artwork:custom">
+    <carousel name="systemcarousel">
+      <minLogoOpacity>0.25</minLogoOpacity>
+    </carousel>
+  </view>
+  <view name="basic,detailed" ifSubset="system-logos:custom">
+    <image name="logo" if="${system.theme} == 'auto-allgames'">
+      <w>1</w>
+      <h>0.34137</h>
+      <offsetY>0.03899</offsetY>
+    </image>
+    <image name="logo" if="${system.theme} == 'auto-favorites'">
+      <w>1</w>
+      <h>0.33455</h>
+      <offsetY>0.03811</offsetY>
+    </image>
+    <image name="logo" if="${system.theme} == 'auto-lastplayed'">
+      <w>1</w>
+      <h>0.32281</h>
+      <offsetY>0.03812</offsetY>
+    </image>
+    <image name="logo" if="${system.theme} == 'c64'">
+      <w>1</w>
+      <h>0.31724</h>
+      <offsetY>0.03895</offsetY>
+    </image>
+    <image name="logo" if="${system.theme} == 'dreamcast'">
+      <w>1</w>
+      <h>0.31944</h>
+      <offsetY>0.03896</offsetY>
+    </image>
+    <image name="logo" if="${system.theme} == 'emulators'">
+      <w>1</w>
+      <h>0.28235</h>
+      <offsetY>0.05509</offsetY>
+    </image>
+    <image name="logo" if="${system.theme} == 'gba'">
+      <w>1</w>
+      <h>0.27500</h>
+      <offsetY>0.03496</offsetY>
+    </image>
+    <image name="logo" if="${system.theme} == 'gbc'">
+      <w>1</w>
+      <h>0.25631</h>
+      <offsetY>0.03053</offsetY>
+    </image>
+    <image name="logo" if="${system.theme} == 'megadrive'">
+      <w>1</w>
+      <h>0.33824</h>
+      <offsetY>0.03854</offsetY>
+    </image>
+    <image name="logo" if="${system.theme} == 'n64'">
+      <w>1</w>
+      <h>0.15761</h>
+      <offsetY>0.04039</offsetY>
+    </image>
+    <image name="logo" if="${system.theme} == 'nes'">
+      <w>1</w>
+      <h>0.33418</h>
+      <offsetY>0.03941</offsetY>
+    </image>
+    <image name="logo" if="${system.theme} == 'ports'">
+      <w>1</w>
+      <h>0.24673</h>
+      <offsetY>0.05203</offsetY>
+    </image>
+    <image name="logo" if="${system.theme} == 'psx'">
+      <w>1</w>
+      <h>0.33034</h>
+      <offsetY>0.04714</offsetY>
+    </image>
+    <image name="logo" if="${system.theme} == 'snes'">
+      <w>1</w>
+      <h>0.22957</h>
+      <offsetY>0.01523</offsetY>
+    </image>
+    <image name="logo" if="${system.theme} == 'tools'">
+      <w>1</w>
+      <h>0.42791</h>
+      <offsetY>0.03910</offsetY>
+    </image>
+    <image name="logo" if="${system.theme} == 'wii'">
+      <w>1</w>
+      <h>0.28387</h>
+      <offsetY>0.03854</offsetY>
+    </image>
+    <image name="logo" if="${system.theme} == 'xbox'">
+      <w>1</w>
+      <h>0.30565</h>
+      <offsetY>0.03854</offsetY>
+    </image>
+  </view>
+  <view name="system,basic,detailed" ifSubset="aspect-ratio:4-3|4-3-auto">
+    <stackpanel name="system-indicators" extra="true">
+      <visible>false</visible>
+    </stackpanel>
+    <stackpanel name="indicators-left" extra="true">
+      <x>0.04688</x>
+      <w>0.4</w>
+      <y ifSubset="font-size:small">0.03542</y>
+      <h ifSubset="font-size:small">0.03333</h>
+      <y ifSubset="font-size:default">0.03125</y>
+      <h ifSubset="font-size:default">0.04167</h>
+      <y ifSubset="font-size:large">0.02708</y>
+      <h ifSubset="font-size:large">0.05000</h>
+      <y ifSubset="font-size:xlarge">0.02083</y>
+      <h ifSubset="font-size:xlarge">0.06250</h>
+      <orientation>horizontal</orientation>
+      <separator>0.015625</separator>
+      <zIndex>11</zIndex>
+      <clock name="left-clock">
+        <color>ffffffaa</color>
+        <fontPath>${themePath}/${fontBold}</fontPath>
+        <fontSize ifSubset="font-size:small|default">0.03333</fontSize>
+        <fontSize ifSubset="font-size:large">0.04167</fontSize>
+        <fontSize ifSubset="font-size:xlarge">0.05000</fontSize>
+        <lineSpacing>1</lineSpacing>
+      </clock>
+      <networkIcon name="left-network">
+        <maxSize>1 1</maxSize>
+        <color>ffffffaa</color>
+        <networkIcon ifSubset="network-icon:ethernet">${themePath}/_inc/images/network-icon-wired.svg</networkIcon>
+        <networkIcon ifSubset="network-icon:default">${themePath}/_inc/images/network-icon-on.svg</networkIcon>
+        <planemodeIcon>${themePath}/_inc/images/network-icon-off.svg</planemodeIcon>
+      </networkIcon>
+      <batteryIcon name="left-battery">
+        <maxSize>1 1</maxSize>
+        <color>ffffffaa</color>
+        <full>${themePath}/_inc/images/battery-icon-100.svg</full>
+        <at75>${themePath}/_inc/images/battery-icon-75.svg</at75>
+        <at50>${themePath}/_inc/images/battery-icon-50.svg</at50>
+        <at25>${themePath}/_inc/images/battery-icon-25.svg</at25>
+        <empty>${themePath}/_inc/images/battery-icon-0.svg</empty>
+        <incharge>${themePath}/_inc/images/battery-icon-charging.svg</incharge>
+      </batteryIcon>
+      <batteryText name="left-batteryText">
+        <color>ffffffaa</color>
+        <fontPath>${themePath}/${fontBold}</fontPath>
+        <fontSize ifSubset="font-size:small|default">0.03333</fontSize>
+        <fontSize ifSubset="font-size:large">0.04167</fontSize>
+        <fontSize ifSubset="font-size:xlarge">0.05417</fontSize>
+        <lineSpacing>1</lineSpacing>
+      </batteryText>
+    </stackpanel>
+  </view>
+  <view name="system,basic,detailed" ifSubset="aspect-ratio:16-9|16-9-auto">
+    <stackpanel name="system-indicators" extra="true">
+      <visible>false</visible>
+    </stackpanel>
+    <stackpanel name="indicators-left" extra="true">
+      <x>0.04103</x>
+      <w>0.4</w>
+      <y ifSubset="font-size:small">0.03542</y>
+      <h ifSubset="font-size:small">0.03333</h>
+      <y ifSubset="font-size:default">0.03125</y>
+      <h ifSubset="font-size:default">0.04167</h>
+      <y ifSubset="font-size:large">0.02708</y>
+      <h ifSubset="font-size:large">0.05000</h>
+      <y ifSubset="font-size:xlarge">0.02083</y>
+      <h ifSubset="font-size:xlarge">0.06250</h>
+      <orientation>horizontal</orientation>
+      <separator>0.015625</separator>
+      <zIndex>11</zIndex>
+      <clock name="left-clock">
+        <color>ffffffaa</color>
+        <fontPath>${themePath}/${fontBold}</fontPath>
+        <fontSize ifSubset="font-size:small|default">0.03333</fontSize>
+        <fontSize ifSubset="font-size:large">0.04167</fontSize>
+        <fontSize ifSubset="font-size:xlarge">0.05000</fontSize>
+        <lineSpacing>1</lineSpacing>
+      </clock>
+      <networkIcon name="left-network">
+        <maxSize>1 1</maxSize>
+        <color>ffffffaa</color>
+        <networkIcon ifSubset="network-icon:ethernet">${themePath}/_inc/images/network-icon-wired.svg</networkIcon>
+        <networkIcon ifSubset="network-icon:default">${themePath}/_inc/images/network-icon-on.svg</networkIcon>
+        <planemodeIcon>${themePath}/_inc/images/network-icon-off.svg</planemodeIcon>
+      </networkIcon>
+      <batteryIcon name="left-battery">
+        <maxSize>1 1</maxSize>
+        <color>ffffffaa</color>
+        <full>${themePath}/_inc/images/battery-icon-100.svg</full>
+        <at75>${themePath}/_inc/images/battery-icon-75.svg</at75>
+        <at50>${themePath}/_inc/images/battery-icon-50.svg</at50>
+        <at25>${themePath}/_inc/images/battery-icon-25.svg</at25>
+        <empty>${themePath}/_inc/images/battery-icon-0.svg</empty>
+        <incharge>${themePath}/_inc/images/battery-icon-charging.svg</incharge>
+      </batteryIcon>
+      <batteryText name="left-batteryText">
+        <color>ffffffaa</color>
+        <fontPath>${themePath}/${fontBold}</fontPath>
+        <fontSize ifSubset="font-size:small|default">0.03333</fontSize>
+        <fontSize ifSubset="font-size:large">0.04167</fontSize>
+        <fontSize ifSubset="font-size:xlarge">0.05417</fontSize>
+        <lineSpacing>1</lineSpacing>
+      </batteryText>
+    </stackpanel>
+  </view>
+  <view name="screen" ifSubset="aspect-ratio:4-3|4-3-auto">
+    <controllerActivity name="controllerActivity">
+      <imagePath>${themeCustomizationsPath}icons/controller.svg</imagePath>
+      <color>ffffffaa</color>
+      <activityColor>ffffff</activityColor>
+      <hotkeyColor>ffffff</hotkeyColor>
+      <horizontalAlignment>left</horizontalAlignment>
+      <pos ifSubset="font-size:small">-0.73338 0.03542</pos>
+      <size ifSubset="font-size:small">1.2 0.03333</size>
+      <itemSpacing ifSubset="font-size:small">0.97500</itemSpacing>
+      <pos ifSubset="font-size:default">-0.72463 0.03125</pos>
+      <size ifSubset="font-size:default">1.2 0.04167</size>
+      <itemSpacing ifSubset="font-size:default">0.96875</itemSpacing>
+      <pos ifSubset="font-size:large">-0.66078 0.02708</pos>
+      <size ifSubset="font-size:large">1.2 0.05000</size>
+      <itemSpacing ifSubset="font-size:large">0.96250</itemSpacing>
+      <pos ifSubset="font-size:xlarge">-0.59690 0.02083</pos>
+      <size ifSubset="font-size:xlarge">1.2 0.06250</size>
+      <itemSpacing ifSubset="font-size:xlarge">0.95312</itemSpacing>
+    </controllerActivity>
+    <image name="controller-cover" extra="true">
+      <path>${themeCustomizationsPath}icons/controller-cover.png</path>
+      <pos ifSubset="font-size:small">0.24162 0.00208</pos>
+      <size ifSubset="font-size:small">0.07500 0.10000</size>
+      <pos ifSubset="font-size:default">0.24412 -0.01042</pos>
+      <size ifSubset="font-size:default">0.09375 0.12500</size>
+      <pos ifSubset="font-size:large">0.30172 -0.02292</pos>
+      <size ifSubset="font-size:large">0.11250 0.15000</size>
+      <pos ifSubset="font-size:xlarge">0.35623 -0.04167</pos>
+      <size ifSubset="font-size:xlarge">0.14062 0.18750</size>
+      <clipRect>0.99 0.99 0.005 0.005</clipRect>
+      <autoFade>false</autoFade>
+      <zIndex>100</zIndex>
+    </image>
+  </view>
+  <view name="screen" ifSubset="aspect-ratio:16-9|16-9-auto">
+    <controllerActivity name="controllerActivity">
+      <imagePath>${themeCustomizationsPath}icons/controller.svg</imagePath>
+      <color>ffffffaa</color>
+      <activityColor>ffffff</activityColor>
+      <hotkeyColor>ffffff</hotkeyColor>
+      <horizontalAlignment>left</horizontalAlignment>
+      <pos ifSubset="font-size:small">-0.80530 0.03542</pos>
+      <size ifSubset="font-size:small">1.2 0.03333</size>
+      <itemSpacing ifSubset="font-size:small">0.98125</itemSpacing>
+      <pos ifSubset="font-size:default">-0.79710 0.03125</pos>
+      <size ifSubset="font-size:default">1.2 0.04167</size>
+      <itemSpacing ifSubset="font-size:default">0.97656</itemSpacing>
+      <pos ifSubset="font-size:large">-0.76541 0.02708</pos>
+      <size ifSubset="font-size:large">1.2 0.05000</size>
+      <itemSpacing ifSubset="font-size:large">0.97188</itemSpacing>
+      <pos ifSubset="font-size:xlarge">-0.72366 0.02083</pos>
+      <size ifSubset="font-size:xlarge">1.2 0.06250</size>
+      <itemSpacing ifSubset="font-size:xlarge">0.96484</itemSpacing>
+    </controllerActivity>
+    <image name="controller-cover" extra="true">
+      <path>${themeCustomizationsPath}icons/controller-cover.png</path>
+      <pos ifSubset="font-size:small">0.17595 0.00208</pos>
+      <size ifSubset="font-size:small">0.05625 0.10000</size>
+      <pos ifSubset="font-size:default">0.17946 -0.01042</pos>
+      <size ifSubset="font-size:default">0.07031 0.12500</size>
+      <pos ifSubset="font-size:large">0.20647 -0.02292</pos>
+      <size ifSubset="font-size:large">0.08437 0.15000</size>
+      <pos ifSubset="font-size:xlarge">0.24119 -0.04167</pos>
+      <size ifSubset="font-size:xlarge">0.10547 0.18750</size>
+      <clipRect>0.99 0.99 0.005 0.005</clipRect>
+      <autoFade>false</autoFade>
+      <zIndex>100</zIndex>
+    </image>
+  </view>
+</theme>

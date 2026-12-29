@@ -1,0 +1,21 @@
+# Only the files listed here are shared. Originals, old versions and working files stay local.
+/*
+!/.gitignore
+!/README.md
+!/CREDITS.md
+!/Art-Book-Next-Accents.zip
+!/deploy/
+!/docs/
+!/optional/
+!/scripts/
+.DS_Store
+__pycache__/
+/scripts/controller-check.sh
+/scripts/controller-icon.sh
+/scripts/find.py
+/scripts/look.py
+/scripts/ports_options.py
+/scripts/logo_sources.py
+/scripts/provenance.py
+/scripts/scrape-check.sh
+/scripts/urls-unused.txt
